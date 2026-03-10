@@ -1,0 +1,4 @@
+---
+- name: reload ufw
+  ansible.builtin.command: ufw reload
+  changed_when: false
